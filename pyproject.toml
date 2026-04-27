@@ -1,0 +1,19 @@
+[project]
+name = "x-poster"
+version = "0.1.0"
+description = "CLI poster for X/Twitter built on Camoufox"
+readme = "README.md"
+authors = [
+    { name = "pulak ghosh", email = "destisdbest@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "camoufox>=0.4.11",
+]
+
+[project.scripts]
+x-poster = "x_poster:main"
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.12.0"]
+build-backend = "uv_build"
